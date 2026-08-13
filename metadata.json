@@ -1,0 +1,6 @@
+{
+  "name": "Hacker House Goa 2026 – Builder ID Card Generator",
+  "description": "Create and share your official Hacker House Goa 2026 Builder ID Card.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
